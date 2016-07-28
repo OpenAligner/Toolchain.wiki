@@ -10,27 +10,28 @@ Analog to Digital
 
 ## SFM (Structure From Motion) Photogrammetry
 
-OpenMVS: open Multi-View Stereo reconstruction library
-OpenMVG:
-ORB-SLAM: keyframe and feature-based Monocular SLAM
-VisualSFM (FLOSS)
-LSD-SLAM: Large-Scale Direct Monocular SLAM (FLOSS) http://vision.in.tum.de/research/vslam/lsdslam
-Agisoft PhotoScan (proprietary, local)
-Autodesk 123D, Autodesk Memento (proprietary, one-click-cloud-based)
+1. OpenMVS: open Multi-View Stereo reconstruction library
+1. OpenMVG:
+1. ORB-SLAM: keyframe and feature-based Monocular SLAM
+1. VisualSFM (FLOSS)
+1. LSD-SLAM: Large-Scale Direct Monocular SLAM (FLOSS) http://vision.in.tum.de/research/vslam/lsdslam
+1. Agisoft PhotoScan (proprietary, local)
+1. Autodesk 123D, Autodesk Memento (proprietary, one-click-cloud-based)
 
 ## Point Cloud -> Mesh -> Isolated Bodies/Solids
 
 FLOSS:
-Blender
+
+1. Blender
 
 Proprietary:
 
-Meshmixer
-Memento
-MODO: full 3d suite with good mesh tools
-Maya
-Cinema4D
-...
+1. Meshmixer
+1. Memento
+1. MODO: full 3d suite with good mesh tools
+1. Maya
+1. Cinema4D
+1. ...
 
 ## Separate all the teeth with ease. No force please.
 

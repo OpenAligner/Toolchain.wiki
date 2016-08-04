@@ -23,6 +23,7 @@ Analog to Digital
 FLOSS:
 
 1. Blender
+1. Meshlab
 
 Proprietary:
 
